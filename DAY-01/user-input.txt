@@ -1,0 +1,41 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+   
+
+    int age;
+
+    string sport;
+    string place;
+     string name;
+
+    cout<<"enter your name"<<endl;
+
+    cout<<"enter your age"<<endl;
+
+    cout<<"enter your place"<<endl;
+
+    cout<<"enter your favorite sport"<<endl;
+
+    cin>>name;
+    cin>>age;
+    cin>>place;
+    cin>>sport;
+
+    cout<<"PERSONAL INFORMATION"<<endl;
+
+    cout<<"NAME IS :"<<name<<endl;
+
+    cout<<"AGE is :"<<age<<endl;
+
+    cout<<"PLACE IS :"<<place<<endl;
+
+    cout<<"FAV SPORT IS :"<<sport<<endl;
+
+    
+
+
+    return 0;    
+}
