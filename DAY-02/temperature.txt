@@ -1,0 +1,19 @@
+#include<iostream>
+using namespace std;
+
+int main()
+{
+
+float c;
+
+float f;
+
+cout<<"enter the Celsius temperature : ";
+cin>> c;
+
+f=(c*9/5)+32;
+
+cout<<"the fahrenheit  temperature :"<<f<<endl;
+
+return 0;
+}

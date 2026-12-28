@@ -1,0 +1,25 @@
+#include<iostream>
+
+using namespace std;
+
+int main()
+{
+float price1,price2,total,discount,finalbill;
+cout<<"enter first product price : ";
+cin>>price1;
+cout<<"enter second product price :";
+cin>>price2;
+
+total= price1+price2;
+cout<<"the total bill : "<<total<<endl;
+
+
+discount =total*10/100;
+cout<<"discounted amount :  "<<discount<<endl;
+
+finalbill= total-discount;
+cout<<"the final bill : "<<finalbill<<endl;
+
+return 0;
+
+}
