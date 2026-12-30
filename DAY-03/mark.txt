@@ -1,0 +1,39 @@
+#include <iostream>
+
+using namespace std;
+
+int main()
+{
+int mark ;
+cout<< "enter the mark : ";
+cin >>mark;
+
+if(mark>=90 && mark<=100)
+{
+cout<< "A grade";
+} 
+
+else if (mark>=80 &&  mark<=89)
+{
+cout<< "B grade";
+}
+else if (mark >=70 && mark<=79)
+{
+cout<<" C garde";
+
+}
+
+else if ( mark>=50 && mark<=69)
+{
+cout<<" D garde";
+
+}
+
+else
+{
+cout<< "fail";
+
+}
+return 0;
+
+}
